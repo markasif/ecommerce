@@ -1,0 +1,20 @@
+{% load static %}
+<html>
+    <head>
+           <link rel="stylesheet" type="text/css" href="{% static 'style.css' %}">
+    </head>
+    <body>
+        <div class="container">
+            <h1>Welcome to the Playground!</h1>
+            <div class="box-container">
+                {% for products in product %}
+                    <div class="box">
+                        <p>{{ products.name }}</p>
+                        <p>{{ products.unit_price }}</p>
+                        <p>{{ products.discounted_price }}</p>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: black;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+.box-container {
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    gap: 20px;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
+
+p {
+    color: red;
+}
